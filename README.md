@@ -1,2 +1,2 @@
 # emorima.github.io
-emorima.love
+[emorima.love](https://emorima.love/)
