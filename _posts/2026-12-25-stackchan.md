@@ -4,7 +4,7 @@ title:  "StackChanを買いました"
 date:   2026-12-25 00:00:00 +0900
 tags: [stackchan]
 ---
-この記事は、[ケーシーエスキャロットキャロット AdventCalendar 2026](https://qiita.com/advent-calendar/2026/kcscarrot) の14日目に投稿する予定だった記事です。
+この記事は、[ケーシーエスキャロット AdventCalendar 2026](https://qiita.com/advent-calendar/2026/kcscarrot) の14日目に投稿する予定だった記事です。
 
 仕事の予定と自分の体力を読み間違えて、記事を書く予定だった週末は、休日出勤と体力回復で消えていました。
 
